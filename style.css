@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&display=swap');
+
+:root {
+    --brand-color: #e63946;
+    --brand-hover: #c1121f;
+    --dark-custom: #1d3557;
+    --light-custom: #f1faee;
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+    padding-top: 70px; 
+    background-color: #f8f9fa;
+    scroll-behavior: smooth;
+}
+
+.bg-dark-custom {
+    background-color: var(--dark-custom) !important;
+}
+.text-brand {
+    color: var(--brand-color) !important;
+}
+
+.btn-brand {
+    background-color: var(--brand-color);
+    color: #fff;
+    border: none;
+    transition: all 0.3s ease;
+}
+.btn-brand:hover {
+    background-color: var(--brand-hover);
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+.hero {
+    position: relative;
+    height: 80vh;
+    min-height: 500px;
+    background: url('img/hero-bg.jpg') center/cover no-repeat fixed;
+}
+.hero-overlay {
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0, 0, 0, 0.6);
+    z-index: 0;
+}
+
+.pizza-card {
+    border-radius: 15px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.pizza-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1) !important;
+}
+
+.card-img-wrapper {
+    overflow: hidden;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+}
+.pizza-card img {
+    height: 250px;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+.pizza-card:hover img {
+    transform: scale(1.1);
+}
+
+.cart-badge {
+    transition: transform 0.2s ease;
+}
+.cart-badge.pop {
+    transform: translate(-50%, -50%) scale(1.3);
+}
